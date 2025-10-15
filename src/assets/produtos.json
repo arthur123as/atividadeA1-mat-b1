@@ -1,0 +1,134 @@
+[
+    {
+      "id": 1,
+      "nome": "Notebook Dell Inspiron 15",
+      "imagem": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/inspiron-notebooks/15-3530-intel/pdp/inspiron-laptop-15-3530-intel-pdp-hero.psd?fmt=png-alpha&wid=570&hei=400&fit=constrain%2C1&qlt=90",
+      "descricao": "Notebook para estudos e trabalho — 8GB RAM, 256GB SSD.",
+      "preco": 3899.90,
+      "categoria": "Informática",
+      "parcelas": 10,
+      "desconto": 5,
+      "nota": 4.8
+    },
+    {
+      "id": 2,
+      "nome": "Smartphone Galaxy A15",
+      "imagem": "https://assets.clarobrasil.mobi/ecommerce-config/planos-celular-claro/aparelhos/Samsung/Galaxy%20A15%205G/images/A15_banner02_mobile.jpg",
+      "descricao": "Câmera tripla, bateria de longa duração.",
+      "preco": 1399.00,
+      "categoria": "Eletrônicos",
+      "parcelas": 10,
+      "desconto": 10,
+      "nota": 4.6
+    },
+    {
+      "id": 3,
+      "nome": "Fone Bluetooth JBL",
+      "imagem": "https://cdn.sistemawbuy.com.br/arquivos/b0c36266e1a9271e949cf113bd58d369/produtos/66644d464f8ee/whatsapp-image-2024-06-08-at-09-18-29-66644d469bfe4.jpeg",
+      "descricao": "Som potente e bateria duradoura.",
+      "preco": 299.99,
+      "categoria": "Acessórios",
+      "parcelas": 6,
+      "desconto": 15,
+      "nota": 4.9
+    },
+    {
+      "id": 4,
+      "nome": "Mouse Gamer RGB",
+      "imagem": "https://rymo.agilecdn.com.br/19948_1.jpg",
+      "descricao": "Sensor preciso, iluminação RGB.",
+      "preco": 149.99,
+      "categoria": "Periféricos",
+      "parcelas": 3,
+      "desconto": 8,
+      "nota": 4.4
+    },
+    {
+      "id": 5,
+      "nome": "Monitor 24'' Full HD",
+      "imagem": "https://i.zst.com.br/thumbs/12/3d/36/1682039801.jpg",
+      "descricao": "Tela com cores nítidas e bordas finas.",
+      "preco": 899.99,
+      "categoria": "Informática",
+      "parcelas": 12,
+      "desconto": 10,
+      "nota": 4.7
+    },
+    {
+      "id": 6,
+      "nome": "Teclado Mecânico RGB",
+      "imagem": "https://cdn.sistemawbuy.com.br/arquivos/a4456ac015133534fb513a1cb95ceb43/produtos/67008d67b40ea/tec-tom-3-6700941d8ca52.jpg",
+      "descricao": "Switches vermelhos e iluminação personalizável.",
+      "preco": 349.99,
+      "categoria": "Periféricos",
+      "parcelas": 8,
+      "desconto": 12,
+      "nota": 4.9
+    },
+    {
+      "id": 7,
+      "nome": "SSD 1TB NVMe",
+      "imagem": "https://m.media-amazon.com/images/I/713h+shZfQL.jpg",
+      "descricao": "Armazenamento rápido para jogos e projetos.",
+      "preco": 599.90,
+      "categoria": "Informática",
+      "parcelas": 6,
+      "desconto": 7,
+      "nota": 4.8
+    },
+    {
+      "id": 8,
+      "nome": "Cadeira Gamer",
+      "imagem": "https://a-static.mlcdn.com.br/450pxx450px/cadeira-gamer-otello-preto-e-vermelho/magazineluiza/237019000/b3fc5faf334ec8354d4177f54df4e87a.jpg",
+      "descricao": "Conforto para longas horas de estudo/stream.",
+      "preco": 799.90,
+      "categoria": "Móveis",
+      "parcelas": 10,
+      "desconto": 10,
+      "nota": 4.5
+    },
+    {
+      "id": 9,
+      "nome": "Webcam 1080p",
+      "imagem": "https://images.tcdn.com.br/img/img_prod/1062466/webcam_usb_full_hd_com_microfone_comtac_9379_24179379_1_695feb5b1546feba5e5f1859299d3def_20211206101145.jpg",
+      "descricao": "Imagem nítida para videochamadas.",
+      "preco": 199.90,
+      "categoria": "Periféricos",
+      "parcelas": 4,
+      "desconto": 5,
+      "nota": 4.3
+    },
+    {
+      "id": 10,
+      "nome": "Roteador Wi-Fi 6",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRkFQHlyY0gNDWLnuImHjQzsWTraxkdd9sSA&s",
+      "descricao": "Conexão rápida e estável para casa e lab.",
+      "preco": 499.90,
+      "categoria": "Eletrônicos",
+      "parcelas": 6,
+      "desconto": 8,
+      "nota": 4.6
+    },
+    {
+      "id": 11,
+      "nome": "Cabo HDMI 2m",
+      "imagem": "https://s3.amazonaws.com/lepok.w/produtos/produtos/03767.webp",
+      "descricao": "Transmissão 4K estável.",
+      "preco": 39.90,
+      "categoria": "Acessórios",
+      "parcelas": 1,
+      "desconto": 0,
+      "nota": 4.2
+    },
+    {
+      "id": 12,
+      "nome": "SSD Externo 1TB",
+      "imagem": "https://cdn.awsli.com.br/600x700/86/86779/produto/121113093/0c4522161f.jpg",
+      "descricao": "Backup veloz e portátil.",
+      "preco": 649.90,
+      "categoria": "Informática",
+      "parcelas": 8,
+      "desconto": 10,
+      "nota": 4.7
+    }
+  ]
